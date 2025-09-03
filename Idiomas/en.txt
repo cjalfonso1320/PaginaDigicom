@@ -1,0 +1,263 @@
+*****nav*******
+Inicio=>Home
+Compañia=>Company
+Services=>Services
+Procesamiento=>Processing
+Procesamiento_Imp=>Tax Processing
+Procesamiento_Rec=>Payment Processing
+Procesamiento_Tarj=>Signature Card Processing
+Procesamiento_Lib=>Warrants Credits Processing
+DigiIndex=>Scanning, Indexing and Fingering
+FábCréd_CarpÚn=>Credit factory - Single Forlder
+GesDoc=>Document Management
+Clientes=>Customer
+Contacto=>Contact
+*******
+**********
+***slider***
+FábCréd=>Credit factory
+CarpÚn=>Single Forlder
+Ver=>See More..
+NacDistDep=>National, district and departmental
+FábCréd_CarpÚn2=>Credit factory Single Forlder
+
+****footer****
+OfPnpal=>Headquarters:
+Derechos=>All rights reserved
+
+
+**CONTENT
+FábCrédTitle=>.::Credit factory
+Vinculacion=>Link and update customers.
+P1=>We are the perfect combination to provide a service tailored to the needs of the market . Filing , document verification, indexing, capturing, applying policies defined by the entity, except policy verification , returns management and control of the operation from the time it lies until it reaches the bank.
+
+AllP=>Applies to all products:
+P2=>Credits natural , legal person in the various lines of credit ; credit cards, consumer loans , car , mortgage , overdrafts , etc.
+
+beneficios=>• Benefits
+l1=>Optimization of stages in the process of credit analysis.
+l2=>Cost reduction in operations.
+l3=>Reduction in response times.
+l4=>Control of duplication of operations.
+l5=>Information Security.
+
+conozca=>SEE MORE OF OUR SERVICES
+
+**NOSOTROS**
+nosotrosTitle=>.::Our company
+P3=>Our social goal is focused on providing outsourcing services , mainly in the implementation of Information Systems for the processing and handling of collections made ​​by financial institutions, governmental and private in accordance with established standards.
+
+mision=>Mision:
+pMision=>We guarantee processing outsourcing services and information security, generating income and promoting social and environmental responsibility in the organization.
+
+vision=>Vision:
+pVision=>Position ourselves as the most reliable and effective of the various sectors of the national economy and international organization.
+
+default=>Default
+Pdefault=>Achieve National leadership by innovating outsourcing processes.
+
+politica=>Quality:
+pPolitica=>Establish long- term relationships with our allies customers, committed to:
+
+l6=>Developing leaders with a sense of belonging.
+l7=>Support safe and innovative processes with the latest technology.
+l8=>Promoting social and environmental responsibility.
+l9=>Meet legal and regulatory requirements.
+l10=>Continually improving the effectiveness of quality management system.
+
+objetivos=>Quality objectives:
+l11=>Promote culture of leaders with belonging to the organization.
+l12=>Processes ensure high security , opportunity and quality.
+l13=>Ensuring confidence in compliance with the requirements agile.
+
+***proc_imp***
+proc_impTitle=>.::Tax Process
+pNacDistDep=>We are the perfect combination to provide a service tailored to the needs of market. Filing , document verification, indexing , capture, application policies defined by the entity, except verification policy , Returns management and control of the operation from the time that lies until it reaches the bank.
+
+pAllP=>We make the processing of information filled out by taxpayers in each form , under the standards of quality, safety and response times required by the authorities of the state.
+
+l14=>Data Collection.
+l15=>Documentary Control.
+l16=>Scan.
+l17=>Indexing.
+l18=>Recovery of missing.
+l19=>Consignment generation.
+l20=>Capture of information.
+l21=>Reporting.
+l22=>Creation of packages.
+l23=>Follow the process step by step Web page.
+
+***convenios**
+conveniosTitle=>.::Payment Processing
+trabajamos=>We work 24 hours to ensure good service and response times.
+
+pTrabajamos=>Software management and automatic management and reference document class , reliable delivery of information to customers of the consolidated record of such collection agreements. Universities, schools, utilities EPS, cell phone, cable, etc.
+
+pTrabajamos2=>Reading aloud is done on camera audio and video content in tulas or envelopes received from customers:
+
+l24=>Number of documents, office type agreement.
+l25=>We identify and classify documents submitted by offices.
+l26=>errors are detected and identified those referred wrong.
+
+**tarjetas**
+tarjetasTitle=>.::Signature Card Processing
+pTarjetas=>Scanning , Indexing , Typing , trimming and cleaning firms from images of the Unique Registration Cards and conditions for customer management operations of the financial and commercial sector.
+
+
+l27=>Security in capturing virtual firm for financial transactions.
+
+**Libranzas**
+LibTitle=>.::Processing warrants credits
+LibP=>Capture, validation and conciliation of the information contained in the conventions of warrants against the database of entities , from images or flat files .
+
+
+**Digitalizacion
+DigiIndex2=>.::Scanning, Indexing and Fingering
+DigiTitle=>Scanning:
+DigiP=>We have a group of expert collaborators in archival administration, regulation and conservation of documents under the law , where the process involves scanning physical documents and ends with the creation of a digital copy , this process ensures the conservation exactly the same and can be obtained by magnetic or electronic means.
+
+indexacion=>Indexing:
+indexP=>We have a group of expert collaborators in archival administration, regulation and conservation of documents under the law , where the process involves scanning physical documents and ends with the creation of a digital copy , this process ensures the preservation of the exact and you can be obtained by magnetic or electronic means .
+
+l28=>Agility in making their decisions and processes.
+l29=>Reduced volume and physical space.
+l30=>Improved efficiency of their employees.
+l31=>Distribution and ease of playback in your documents.
+l32=>Access to information anywhere in the world.
+l33=>Security of your information.
+
+Digit=>Typing:
+DigitP=>This process allows you to capture information from a physical or magnetic document on specific customer applications , which is performed with double capture of data with different users and further validation of the inconsistencies and veracity of captured is carried out ensuring the quality of the processed information , allowing excellent response times and real-time queries .
+
+l34=>>Automation.
+l35=>Management of various formats and adapting tools.
+l36=>Staff trained in data collection.
+l37=>Immediate Availability of information.
+l38=>Cost reduction in data processing.
+l39=>Response time line with the market.
+
+****gestionDoc****
+gestionDocTitle=>.::Document Management
+gestionDocP=>We provide instructions for the production , control, distribution and review of documents considering physical standards and customer requirements.
+
+ElAc=>• Development and Update:
+
+l41=>Training employees process.
+l42=>Preliminary research on the processes of the company.
+l43=>Survey documents produced by each area.
+l44=>Identification of folders and documents ( Fund - Section - Sub Section ).
+l45=>Register of documents collected in the document management software.
+l46=>Sorting and organizing documents per customer.
+
+Archivo=>File management - File Central - Historical Archive
+
+l47=>Classification of documents depending importance.
+l48=>Fitness training documentation.
+l49=>Cleaning the documentation.
+l50=>Removing metallic material.
+l51=>Identification of the material affected by Biodeterioration.
+l52=>Review and foliation ( consecutive and chronological ).
+l53=>Units conservation and restocking.
+l54=>Scan.
+l55=>Indexing.
+l56=>Fingering ( Data Capture ).
+l57=>Manage file.
+l58=>Creating virtual customer folder.
+l59=>Integration of your documents folder and document management software.
+l60=>File and physical custody of folders is enabled via web query the virtual folder and your documents.
+l61=>Collection of information to feed back the withholding table.
+
+webImg=>Web image query:
+webImgP=>Connecting to the page Digicom, you can view each of the images are indexed , they are stored on our servers and allow search through the different indexed fields , allowing consultation from anywhere with an internet connection.
+                
+**Clientes***
+Clientestitle=>.::Our Clients
+
+***contactenos*** 
+Cont1=> Main office
+Cont2=>Contingency headquarter
+Cont3=>Cali Office
+Cont4=>Medellín Office
+Cont5=>Barranquilla Office
+Cont6=>Bucaramanga Office
+Cont7=>Cartagena Office
+Cont8=>Ibagué Office
+Cont9=>Manizales Office
+Cont10=>Pereira Office
+
+***bioseguridad***
+Bioseguridad=>Biosafety
+ElemBio=>Biosafety Elements
+
+tapabocasTitle=>.::MASKTEC COVER
+pTapabocas=>
+High protection system, specifically designed to function as a high potency microbial barrier against viruses, bacteria, particles and fluids, fiber free, hypoallergenic, high filtering capacity and resistant elastic. We are a national manufacturer
+Componentes=>• Components
+
+l62=>100% polypropylene non-woven fabric.
+l63=>External layer 30g / m2 (2% approximate).
+l64=>Inner layer 20g / m2 (2% approximate).
+l65=>Filtration of the fabric 20g / m2 (2% approximate).
+l66=>Individual packaging and if desired with the company logo.
+
+Uso=>• Use:
+
+l67=>Medical and Personal.
+Registro=>Registration: IMVIMA
+
+TermometrosTitle=>.::THERMOMETERS IN ENGLISH
+P1Termo=>Infrared thermometer SIMZO HW-F7 measures on the forehead and without contact.
+P2Termo=>It is a portable gun type for domestic and medical temperature recording, with a 3-color LCD with backlight, to warn of fever. Designed for babies, adults and objects. Resolution 0.1ºC.
+P2TermoStrong=>SMALL SIZE / THREE COLOR BACKLIGHT
+
+Caracteristicas=>• Characteristics:
+
+l68=>Scope for human body: 34.0 ° C- 43.0 ° C.
+l69=>Scope for the object: 0 ° C-93 ° C. 
+l70=>Three three-color backlit displays.
+l71=>C / F reading available.
+l72=>10 Memories.
+l73=>Auto power off.
+l74=>Battery level indication.
+l75=>Buzzer for fever alarm.
+
+Norma=>Applicable standard: EN 12470-5 and ASTM E 1965-98
+Etecnicas=>Technical specifications
+
+l76=>Measuring distance: 5CM-8CM
+l77=>Accuracy for the human body: ± 0.2 ° C / 0.4 ° F 34.0 to 42.0 ° C (93.2-107.6 ° F). <br> ± 0.3 ° C / 0.5 ° F 42.1 to 43.0 ° C (107.7-109.4 ° F).
+l78=>Accuracy for the object: ± 1oC / 1.8oF 0-93oC (32-199.4oC).
+l79=>Resolution: 0.1oC / 0.1oC.
+l80=>Operating state: 15.0 ° C to 40.0 ° C (59 ° F-104.0 ° F).
+l81=>Humidity: 95% non-condensing.
+l82=>Storage condition: -25.0 oC-55.0 ° C (-13.0 oF-131.0 ° F).
+l83=>Battery: 2 * AAA battery.
+l84=>Dimension: 80 * 135 * 40MM.
+
+embalaje=>Packing information:
+l85=>Color box size: 163 * 88 * 47MM
+l86=>Quantity / ctn: 60PCS
+l87=>G.W./ctn: 7.4KG (without battery)
+l88=>Scan size: 47 * 35 * 32CM
+
+tapabocas=>Face mask
+termo=>Thermometers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,39 @@
+
+.contenedor_galeria .lightbox:before {
+    font: var(--fa-font-solid);
+    content: "\f002";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: -13px;
+    margin-left: -13px;
+    opacity: 0;
+    color: #fff;
+    font-size: 26px;
+    pointer-events: none;
+    z-index: 9000;
+    transition: 0.4s;
+}
+
+
+.contenedor_galeria .lightbox:after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-color: rgba(46, 132, 206, 0.7);
+    
+    
+    transition: 0.4s;
+}
+
+.contenedor_galeria .lightbox:hover:after,
+.contenedor_galeria .lightbox:hover:before {
+    opacity: 1;
+}
+
+.baguetteBox-button {
+    background-color: transparent !important;
+}

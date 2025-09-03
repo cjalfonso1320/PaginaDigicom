@@ -1,0 +1,133 @@
+body, nav, ul, li, a  {margin: 0; padding: 0;}
+.contmenu {
+    width: 65%;
+	float:right;
+/*  max-width: 900px; 
+    margin: 10px auto; */
+}
+.contmenu a{
+	text-transform:uppercase;
+}
+.toggleMenu {
+    display:none;
+    background:#333;
+    padding:10px 0px 10px 15px;
+    color:#fff;
+}
+.navMenu {
+    list-style: none;
+     *zoom: 1;
+     background:#FFF;
+	 float:right;
+}
+.navMenu:before,
+.navMenu:after {
+    content: " "; 
+    display: table; 
+}
+.navMenu:after {
+    clear: both;
+}
+.navMenu ul {
+    list-style: none;
+	font-size:90%;
+}
+.navMenu a {
+    padding:15px 25px;
+    color:#333;
+}
+.navMenu a:hover{
+	background:#273576;
+	color:#FFF;
+}
+.navMenu .test .parent, .navMenu .test .active{
+	background:#273576;
+	color:#FFF;
+}
+.navMenu li {
+    position: relative;
+}
+.navMenu > li {
+    float: left;
+}
+.navMenu > li > .parent {
+    background-image: url("images/downArrow.png");
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+}
+.navMenu > .hover > .parent  {
+	background:#273576;
+	color:#FFF;
+} 
+.navMenu > li > a {
+    display: block;
+}
+.navMenu li  ul {
+    position: absolute;
+    left: -9999px;
+	width:200px;
+}
+.navMenu > li.hover > ul {
+    left: 0;
+}
+.navMenu li li.hover ul {
+    left: 100%;
+    top: 0;
+}
+.navMenu li li a {
+	display:block;
+	position:relative;
+	z-index:100;
+	color:#333;
+    padding:7px 25px;	
+	background:#E6E6E6;
+}
+.navMenu li li a.parent{
+	background-image: url("images/li-icon.png");
+    background-repeat: no-repeat;
+    background-position: 95% 50%;
+}
+.navMenu li li li a {
+	z-index: 200;
+	background: #5A6DC9;
+	color:#FFF;
+}
+
+@media screen and (max-width: 768px) {
+    .active {
+        display: block;
+    }
+	.navMenu {
+        float: none;
+    }
+    .navMenu > li {
+        float: none;
+    }
+    .navMenu > li > .parent {
+        background-position: 95% 50%;
+    }
+    .navMenu li li .parent {
+        background-image: url("images/downArrow.png");
+        background-repeat: no-repeat;
+        background-position: 95% 50%;
+    }
+    .navMenu ul {
+        display: block;
+        width: 100%;
+    }
+	.navMenu li  ul {
+		width:100%;
+	}
+   .navMenu > li.hover > ul , .navMenu li li.hover ul {
+        position: static;
+    }
+.contmenu {
+	width:100%;
+	}
+.toggleMenu	{
+	width:96%;
+    background-image: url("images/downArrow.png");
+    background-repeat: no-repeat;
+    background-position: 85% 50%;	
+}
+}

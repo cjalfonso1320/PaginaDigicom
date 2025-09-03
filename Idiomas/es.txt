@@ -1,0 +1,244 @@
+*****nav*******
+Inicio=>Inicio
+Compañia=>Compañia
+Services=>Servicios
+Procesamiento=>Processing
+Procesamiento_Imp=>Procesamiento de Impuestos
+Procesamiento_Rec=>Procesamiento de Recaudos
+Procesamiento_Tarj=>Procesamiento Tarjeta de Firmas
+Procesamiento_Lib=>Procesamiento de Créditos de Libranzas
+DigiIndex=>Digitalización, Indexación y Digitación
+FábCréd_CarpÚn=>Fábricas de Crédito - Carpeta Única
+GesDoc=>Gestión Documental
+Clientes=>Clientes
+Contacto=>Contacto
+**********
+***slider***
+FábCréd=>Fábricas de Crédito
+CarpÚn=>Carpeta Única
+Ver=>Ver mas..
+NacDistDep=>Nacionales, Distritales y Departamentales
+FábCréd_CarpÚn2=>Fábricas de Crédito Carpeta Única
+
+****footer****
+OfPnpal=>Oficina Principal:
+Derechos=>Todos los derechos Reservados
+
+**CONTENT
+FábCrédTitle=>.::Fábrica de Crédito
+Vinculacion=>Vinculación y actualización de clientes
+P1=>Somos la alianza perfecta para ofrecer un servicio acorde a las necesidades del mercado. Radicación, Verificación de documentos, indexación, captura, aplicación de póliticas definidas por la entidad, verificación de políticas con excepción, menjo de devoluciones y control de la operación desde el momento que se radica hasta que llega al Banco.
+
+AllP=>Aplica para todos los productos:
+P2=>Créditos de persona natural, jurídica en las diferentes líneas de crédito; tarjetas de crédito, créditos de consumo, vehículo, hipotecario, sobregiros, etc...
+
+beneficios=>• Beneficios:
+l1=>Optimización de etapas en el proceso de Análisis de Crédito.
+l2=>Reducción de costos en las operaciones.
+l3=>Reducción en Tiempos de respuesta.
+l4=>Control de duplicaciones de las operaciones.
+l5=>Seguridad de la información
+
+conozca=>CONOZCA MÁS DE NUESTROS SERVICIOS
+
+**NOSOTROS**
+nosotrosTitle=>.::Quienes Somos
+P3=>Nuestro objetivo social está orientado a la prestación de servicios de Outsourcing, <br> principalmente en la implementación de Sistemas de Informática para el procesamiento y manejo de recaudos realizados por Entidades Financieras, Gubernamentales y Provadas de conformidad con las normas establecidas.
+
+mision=>Misión:
+pMision=>Garantizamos servicios de tercerización en procesamiento y seguridad de la información, generando renta y fomentando responsabilidad social y ambiental en la organización.
+
+vision=>Visión:
+pVision=>Posicionarnos como la organización más confiable y efectiva de los diferentes sectores de la economía nacional e internacional.
+
+default=>Default
+Pdefault=>Alcanzar el liderazgo Nacional innovando procesos de tercerización.
+
+politica=>Polílitca de calidad:
+pPolitica=>Establecer relaciones a largo plazo con nuestros clientes aliados, comprometidos en:
+
+
+l6=>Formar líderes con sentido de pertenencia.
+l7=>Apoyar procesos seguris e innovadores con tecnologia de última generación.
+l8=>Fomentar la responsabilidad social y ambiental.
+l9=>Cumplir los requisitos legales y reglamentarios.
+l10=>Mejorando continuamente la eficacia del sistema de Gestión de la Calidad
+
+objetivos=>Objetivos de calidad:
+l11=>Fomentar cultura de líderes con pertenencia hacia la origanización.
+l12=>Garantizar procesos de alta seguridad, oportunidad y calidad.
+l13=>Asegurar confianza con el cumplimiento ágil de los requisitos.
+
+***proc_imp***
+proc_impTitle=>.::Procesamiento de Impuestos
+pNacDistDep=>Somos la alianza perfecta para ofrecer un servicio acorde a las necesidades del mercado. Radicación, Verificación de documentos, indexación, captura, aplicación de póliticas definidas por la entidad, verificación de políticas con excepción, menjo de devoluciones y control de la operación desde el momento que se radica hasta que llega al Banco.
+
+pAllP=>Realizamos el procesamiento de la información diligenciada por los contribuyentes en cada formulario, bajo los estándares de calidad, seguridad y tiempos de respuestaexigidos por los entes del estado.
+
+l14=>Recolección de información
+l15=>Control Documental
+l16=>Digitalización
+l17=>Indexación
+l18=>Recuperación de faltantes.
+l19=>Generación de Consignación.
+l20=>Captura de la Información.
+l21=>Generación de Informes
+l22=>Conformación de Paquetes
+l23=>Seguimiento del proceso paso a paso por página Web
+
+***convenios**
+conveniosTitle=>.::Procesamiento de Recaudos
+trabajamos=>Trabajamos 24 horas para poder garantizar un buen servicio y tiempos de respuesta.
+
+pTrabajamos=>Software de manejo y administración automática de referencia y clase socumental, entrega de información confiable a clientes del registro consolidado de los convenios de recaudo como: Universidades, colegios, servicios públicos EPS, telefonía celular, television por cable, etc.
+
+pTrabajamos2=>Se hace Lectura en voz alta frente a cámaras de audio y video del contenido en las tulas o sobres recibidos del cliente:
+
+l24=>Numero de Documentos, oficina tipo convenio.
+l25=>Identificamos y clasificamos documentos remitidos por las oficinas
+l26=>Se detecta errores y se identifican los que estan mal remitidos.
+
+**tarjetas**
+tarjetasTitle=>.::Procesamiento Tarjeta de Firmas
+pTarjetas=>Digitalizacion, Indexación, Digitalización, recorte y limpieza de las firmas desde las ímagenes de las Tarjetas Únicas de Registro y condiciones de manejo de clientes para operaciones del sector financiero y comercial.
+
+l27=>Seguridad en la captura de firma virtual para transacciones financieras.
+
+**Libranzas**
+LibTitle=>.::Procesamiento de Créditos de Libranzas
+LibP=>Captura, validacion, cuadre y conciliación de la información contenida en los convenios de libranzas, contra la base de datos de las entidades, desde las imágenes o archivos planos.
+
+
+**Digitalizacion**
+DigiIndex2=>.::Digitalización, Indexación y Digitación
+DigiTitle=>Digitalización:
+DigiP=>Contamos con un grupo de colaborades expertos en administración archivística, reglamentación y conservación de los documentos según la legislación, donde su proceso consiste en la digitalización de los documentos físicos y termina con la creación de una copia digital, este proceso garantiza la conservación exacta del mismo y se puede obtener por medio magnético o electrónico.
+
+indexacion=>Indexación:
+indexP=>Contamos con un grupo de colaborades expertos en administración archivística, reglamentación y conservación de los documentos según la legislación, donde su proceso consiste en la digitalización de los documentos físicos y termina con la creación de una copia digital, este proceso garantiza la conservación exacta del mismo y se puede obtener por medio magnético o electrónico.
+
+l28=>Agilidad en la toma de sus decisiones y procesos. 
+l29=>Reducción de volumen y espacio físico.
+l30=>Mayor eficiencia de sus empleados.
+l31=>Distribucion y facilidad de reproducción en sus documentos.
+l32=>Acceso a su información en cualquier lugar del mundo.
+l33=>Seguridad de su información.
+
+Digit=>Digitación:
+DigitP=>Este Proceso permite capturar la información de un documento físico o magnético, sobre aplicaciones especificas del ccliente, el cual se realiza con doble captura de datos con diferentes usuarios y posteriormente se efectúa una validacion de las inconsistencias y veracidad de lo capturado, garantizando la calidad de la información procesada, permitiendo excelentes tiempos de respuesta y consultas en tiempo real.
+
+l34=>>Automatización de procesos.
+l35=>Manejo de diversos formatos y adecuación de herramientas.
+l36=>Personal capacitado en captura de datos.
+l37=>Disponibilidad inmediata a la información.
+l38=>Reducción de costos en procesamiento de datos.
+l39=>Tiempo de respuesta acorde con el mercado.
+
+
+****gestionDoc****
+gestionDocTitle=>.::Gestion Documental
+gestionDocP=>Proporcionamos intrucciones para la elaboración, control, distribución y revisión de los documentos físicos teniendo en cuenta normas y requerimientos del cliente.
+
+ElAc=>• Elaboración y Actualización:
+
+l41=>Capacitación del proceso a sus empleados.
+l42=>Investigación preliminar sobre los procesos de la empresa.
+l43=>Encuestas de los documentos producidos por cada área.
+l44=>Identificación de carpetas y documentos (Fondo - Sección - Sub Sección).
+l45=>Registro de los documentos recolectados en el software de gestión documental.
+l46=>Clasificación, ordenación y organización de documentos por cliente.
+
+Archivo=>Archivo de gestión - Archivo central - Archivo Historico
+
+l47=>Clasificación de los documentos dependiendo importancia.
+l48=>Preparación física de la documentación.
+l49=>Limpieza de la documentación.
+l50=>Eliminación de Material metálico.
+l51=>Identificación del material afectado por Biodeterioro.
+l52=>Revisión y foliación (consecutiva y cronológica).
+l53=>Unidades de conservación y realmacenamiento.
+l54=>Digitalización.
+l55=>Indexación. 
+l56=>Digitación (Captura de Datos).
+l57=>Manejo de archivo.
+l58=>Creación de la carpeta virtual por cliente.
+l59=>Incorporación de la carpeta y sus documentos al software de gestión documental.
+l60=>Archivo y custodia de carpetas físicas Se habilita consulta vía web a la carpeta virtual y a sus documentos.
+l61=>Recolección de información para retroalimentar la tabla de retención.
+
+webImg=>Consulta de imágenes web:
+webImgP=>Conectándose a la página de Digicom podrá consultar una de las imagenes que sean indexasas, estas quedan almacenadas en nuestros servidores y permiten su búsqueda a través de los diferentes campos indexados, permitiendo su consulta desde cualquier parte con una conexion de Internet.
+
+**Clientes***
+Clientestitle=>.::Nuestos Clientes
+
+
+***contactenos*** 
+Cont1=>Oficina Principal
+Cont2=>Oficina Contingencia
+Cont3=>Oficina Cali
+Cont4=>Oficina Medellin
+Cont5=>Oficina Barranquilla
+Cont6=>Oficina Bucaramanga
+Cont7=>Oficina Cartagena
+Cont8=>Oficina Ibagué 
+Cont9=>Oficina Manizales
+Cont10=>Oficina Pereira
+
+***bioseguridad***
+Bioseguridad=>Bioseguridad
+ElemBio=>Elementos de Bioseguridad
+
+tapabocasTitle=>.::TAPABOCAS MASKTEC
+pTapabocas=>Sistema de alta protección, diseñado específicamente para funcionar como una barrera microbiana de alta potencia contra virus, bacterias, partículas y fluidos, libre de fibras, hipoalérgico, alta capacidad de filtración y elástico resistente. Somos fabricante nacional
+Componentes=>• Componentes:
+
+l62=>Tela no Tejida 100% polipropileno.
+l63=>Capa Externa 30g/m2 (2% aproximado).
+l64=>Capa Interna 20g/m2 (2% aproximado).
+l65=>Filtración de la tela 20g/m2 (2% aproximado).
+l66=>Empaque individual y si lo desea con el logotipo de la empresa.
+
+Uso=>• Uso:
+
+l67=>Medico y Personal.
+
+Registro=>Registro: IMVIMA
+
+TermometrosTitle=>.::TERMOMETROS
+P1Termo=>Termómetro infrarrojo SIMZO HW-F7 mide en la frente y sin contacto.
+P2Termo=>Es tipo pistola portátil para registro de temperatura doméstica y médica, con LCD de 3 colores con retroiluminación, para advertir fiebre. Diseñado para bebés, adultos y objetos. Resolución 0,1ºC.
+P2TermoStrong">LUZ DE FONDO DE TAMAÑO PEQUEÑO/TRES COLORES
+
+Caracteristicas=>• Caracteristicas:
+
+l68=>Alcance para el cuerpo humano: 34, 0°C- 43, 0°C.
+l69=>Alcance para el objeto: 0°C-93°C.
+l70=>Tres pantallas retroiluminada de tres colores.
+l71=>Lectura C/F disponible.
+l72=>10 Recuerdos.
+l73=>Apagado automático.
+l74=>Indicación del nivel de la batería.
+l75=>Buzzer para alarma de fiebre.
+
+Norma=>Norma aplicable: EN 12470-5 y ASTM E 1965-98
+Etecnicas=>Especificaciones Tecnicas
+
+l76=>Distancia de medición: 5CM-8CM.
+l77=>Precisión para el cuerpo humano: ±0,2°C/0,4 °F 34,0 a 42,0 °C (93,2-107,6 °F). <br> ±0,3 °C/0,5 °F 42,1 a 43,0 °C (107,7-109,4 °F).
+l78=>Precisión para el objeto: ±1oC/1,8oF 0-93oC (32-199,4oC).
+l79=>Resolución: 0,1oC/0,1oC.
+l80=>Estado de funcionamiento: 15,0 °C a 40,0 °C (59 oF-104,0 °F).
+l81=>Humedad: 95% sin condensación.
+l82=>Condición de almacenamiento: -25,0 oC-55,0 °C (-13,0 oF-131,0 °F).                                
+l83=>Batería: Batería de 2 * AAA.
+l84=>Dimensión: 80 * 135 * 40 MM.
+
+embalaje=>Información de embalaje:
+l85=>Tamaño de la caja de colores: 163 * 88 * 47MM 
+l86=>Cantidad/ctn: 60PCS
+l87=>G.W./ctn: 7.4KG (sin batería)
+l88=>Tamaño de La tomografía: 47 * 35 * 32CM
+
+tapabocas=>Tapabocas
+termo=>Termometros
