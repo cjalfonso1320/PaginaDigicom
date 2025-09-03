@@ -844,9 +844,10 @@ img {
 }
 
 .modal-content-alerta {
+    background-color: #fff;
     margin: 10% auto;
     padding: 20px;
-    width: 700px;
+    width: 80%;
     border-radius: 8px;
     text-align: center;
     position: relative;
@@ -865,4 +866,24 @@ img {
     color: #273576;
     margin-bottom: 20px;
     border-bottom: rgb(245, 82, 82) 3px solid;
+}
+.texto-alerta {
+    font-size: 20px !important;
+    color: #333;
+    margin-bottom: 20px;
+}
+.importante {
+    font-size: 25px !important;
+    font-weight: bold;
+    color: rgb(245, 82, 82);
+    margin-bottom: 20px;
+}
+.img-alerta {
+    width: 30% !important;
+    margin-bottom: 20px;
+    animation: parpadeo 1s infinite;
+}
+@keyframes parpadeo {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
 }
