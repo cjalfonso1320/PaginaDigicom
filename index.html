@@ -97,6 +97,7 @@
                         <li><a href="https://api.whatsapp.com/send?phone=+573204320979 &text=Hola, Somos Digicom, En que te podemos ayudar?"
                                 target="_blank" data-lang="Clientes"><span><span class="fab fa-whatsapp whatsap"></span>
                                     Chatea con Nosotros</span></a></li>
+                        <li><a href="#" data-bs-toggle="modal" data-bs-target="#PTDModal">Politica de Tratamiento de Datos</a></li>
                     </ul>
                 </div>
             </div>
@@ -179,10 +180,10 @@
         </div>
         <div id="middle" class="row">
 
-            <div id="servbaners" class="col-8">
+            <div id="servbaners" class="col-10">
                 <div class="prods_grid">
                     <a href="https://www.digicom.com.co/Mensajeria/index.html"><img src="imgs/middle/mensjaeria.jpg"
-                            alt="" style="height: 170px;"></a>
+                            alt=""></a>
                     <div class="prods_int SkyBlue">
                         <a href="https://www.digicom.com.co/Mensajeria/index.html" data-lang="ElemBio"><span>Mensajeria
                                 Masiva</span></a>
@@ -197,7 +198,7 @@
                     </div>
                 </div>
                 <div class="prods_grid">
-                    <a href="enlaces/digitalizacion.html"><img src="imgs/middle/digindex.jpg" style="height:150px"
+                    <a href="enlaces/digitalizacion.html"><img src="imgs/middle/digindex.jpg"
                             alt=""></a>
                     <div class="prods_int Navy">
                         <a href="enlaces/digitalizacion.html" data-lang="DigiIndex"><span>Digitalización, Indexación y
@@ -206,7 +207,7 @@
                 </div>
                 <div class="prods_grid">
                     <a href="enlaces/carpeta_unica.html"><img src="imgs/middle/carpeta.jpg" alt=""
-                            style="height: 150px;"></a>
+                            ></a>
                     <div class="prods_int Turquoise">
                         <a href="enlaces/carpeta_unica.html" data-lang="FábCréd_CarpÚn2"><span
                                 style="font-size: 100%;">Fábrica de Crédito Carpeta Única</span></a>
@@ -214,7 +215,7 @@
                 </div>
                 <div class="prods_grid">
                     <a href="enlaces/tarjeta_firmas.html"><img src="imgs/middle/firma.jpg" alt=""
-                            style="height: 150px;"></a>
+                            ></a>
                     <div class="prods_int CadetBlue">
                         <a href="enlaces/tarjeta_firmas.html" data-lang="Procesamiento_Tarj"><span>Procesamiento Tarjeta
                                 de Firmas</span></a>
@@ -222,14 +223,21 @@
                 </div>
                 <div class="prods_grid">
                     <a href="enlaces/Foto_Deteccion.html"><img src="imgs/middle/fotodeteccion.png" alt=""
-                            style="height: 150px;"></a>
+                            ></a>
                     <div class="prods_int azul">
                         <a href="enlaces/Foto_Deteccion.html" data-lang=""><span>Foto Detección electrónica e
                                 integración</span></a>
                     </div>
                 </div>
+                <div class="prods_grid">
+                    <a href="enlaces/Foto_Deteccion.html"><img src="imgs/middle/fotodeteccion.png" alt=""
+                            ></a>
+                    <div class="prods_int azul">
+                        <a href="enlaces/control_doc.html" data-lang=""><span>Gestión Documental</span></a>
+                    </div>
+                </div>
             </div>
-            <div id="leftbar" class="col-4">
+            <div id="leftbar" class="col-2">
                 <div class="prods_int blue">
                     <a href="enlaces/contactenos.html"><img src="imgs/middle/sedes-ttl.png" alt=""></a>
                 </div>
@@ -261,7 +269,7 @@
         </div>
     </div>
 
-    <div id="myModal" class="modal-alerta">
+    <!-- <div id="myModal" class="modal-alerta">
         <div class="modal-content-alerta">
             <span id="closeBtn" class="close">&times;</span>
             <div class="row justify-content-center align-items-center g-2">
@@ -293,22 +301,32 @@
                 utilizado para engañar.</p>
             <img src="imgs/fraude/empresa_fraude.png" alt="Logo Falso" style="max-width: 400px; margin-top: 10px;">
         </div>
+    </div> -->
+<!-- Modal Politica Tratamiento de Datos-->
+<div class="modal fade" id="PTDModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Politica de Tratamiento de Datos</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <iframe src="imgs/SGI-PO-003 Política de tratamiento de datos personales.pdf#toolbar=0&navpanes=0&scrollbar=0" style="border: none;" width="100%" height="500px" frameborder="0"></iframe>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+      </div>
     </div>
-
+  </div>
+</div>
     <!-- javascript -->
     <script src="js/jquery.js"></script>
     <script src="js/popper.js"></script>
     <script src="js/bootstrap.min.js"></script>
     <script src="css/dropdown/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
     <script src="js/script.js"></script>
-    <script>
-        window.onload = function () {
-            document.getElementById('myModal').style.display = 'block';
-            document.getElementById('closeBtn').onclick = function () {
-                document.getElementById('myModal').style.display = 'none';
-            };
-        };
-    </script>
 
 </body>
 

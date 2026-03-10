@@ -166,12 +166,63 @@ hr {
 }
 
 .navMenu {
-    width: 105%;
+    width: 100% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.navMenu > li {
+    display: block;
+    white-space: nowrap;
 }
 
+.navMenu > li > a {
+    padding: 10px 8px !important;
+    font-size: 11px !important;
+    display: block;
+    text-align: center;
+}
+
+.navMenu > li:last-child a {
+    font-size: 10px !important;
+    max-width: 150px;
+    line-height: 1.2;
+}
+
+.navMenu ul{
+    position: absolute;
+    width: 280px !important;
+    background-color: #fff;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 0;
+    margin: 0;
+    z-index: 9999;
+}
+.navMenu ul li a {
+    display: block !important;
+    padding: 12px 15px !important;
+    text-align: left !important;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+    white-space: normal !important;
+    color: #333;
+}
+.navMenu ul li a:hover{
+    background-color: #273576 !important;
+    color: #fff !important;
+}
+.navMenu ul ul {
+    left: 100% !important;
+    top: 0 !important;
+}
 .contmenu {
-    width: 108% !important;
-    float: right;
+    width: 100% !important;
+    float: none !important;
+    display: flex;
+    justify-content: center;
 }
 
 .contmenu a {
@@ -340,20 +391,28 @@ input {
 }
 
 .prods_grid img {
-    width: 100%;
+    width: 100% !important;
+    height: 150px !important;
+    object-fit: cover;
+    display: block;
 }
 
 .prods_int {
-    width: 100%;
+    flex-grow: 1;
+    display: flex;
 }
 
 .prods_int a {
-    display: block;
-    padding: 10px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    padding: 10px 5px !important;
+    min-height: 60px;
+    font-size: 15px;
     color: #fff;
-    text-transform: uppercase;
-    text-decoration: none !important;
-    font-weight: 700;
+    font-weight: bold;
 }
 
 .prods_int a:hover {
@@ -649,6 +708,11 @@ ul.MenuBarVertical a:hover {
 
 #servbaners {
     text-align: center;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 2px;
+    align-items: stretch;
 }
 
 #servbaners img {
@@ -733,6 +797,7 @@ img {
         width: 100%;
         margin: 0 auto;
         min-height: 95px;
+        max-width: 1200px;
     }
 
     #middle {
@@ -785,9 +850,12 @@ img {
     }
 
     .prods_grid {
-        width: 49%;
-        font-size: 80%;
-        margin-bottom: 5px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+        font-size: 90%;
+        margin-top: 10px;
     }
 
     #leftbar {
@@ -886,4 +954,179 @@ img {
 @keyframes parpadeo {
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
+}
+
+/* acordion gestion documental */
+#accordionGestion{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+}
+.custom-accordion{
+    margin-top: 20px;
+    background: transparent;
+}
+.box-item{
+    display: contents;
+    flex: 1;
+    min-width: 150px;
+    margin-bottom: 0 !important;
+    border: none !important;
+    background: transparent !important;
+}
+.box-button{
+    background-color: #273576 !important;
+    color: white !important;
+    border-radius: 5px !important;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 15px 5px !important;
+    text-transform: uppercase;
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s;
+}
+.accordion-collapse{
+    width: 100%;
+    order: 2;
+    margin-top: 15px;
+}
+.accordion-header{
+    flex: 1;
+    min-width: 180px;
+    order: 1;
+}
+
+.box-button:not(.collapsed){
+    background-color: #0099cc !important;
+    color: white !important;
+    box-shadow: none;
+}
+.box-button::after{
+    filter: brightness(0) invert(1);
+    display: none;
+}
+
+.accordion-body{
+    width: 100%;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-size: 13px;
+    color: #444;
+}
+
+/* TABLA COMPARATIVA */
+/* Contenedor de cards apilados */
+.stacked-comparison {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 10px 0;
+}
+
+/* Estructura del card horizontal */
+.horizontal-card {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border: 1px solid #e0e0e0;
+}
+
+/* Columna izquierda (Título) */
+.side-header {
+    width: 200px;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.side-header h3 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    z-index: 2;
+    text-transform: uppercase;
+}
+
+.header-icon {
+    font-size: 40px;
+    color: rgba(255,255,255,0.2);
+    margin-top: 10px;
+}
+
+/* Colores de los headers */
+.internal .side-header { background-color: #6c757d; } /* Gris */
+.bpo .side-header { background-color: #273576; }      /* Azul Digicom */
+
+/* Badge Recomendado */
+.badge-recommended {
+    position: absolute;
+    top: 10px;
+    background: #0099cc;
+    color: white;
+    font-size: 9px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Grilla de contenido (Derecha) */
+.content-grid {
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* DOS COLUMNAS */
+    gap: 15px;
+    padding: 25px;
+    background: #fff;
+}
+
+/* Ítems individuales */
+.comp-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.comp-item i {
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+/* Colores de iconos según el card */
+.internal .comp-item i { color: #d9534f; } /* Rojo suave para interna */
+.bpo .comp-item i { color: #28a745; }      /* Verde para BPO */
+
+/* Responsive para celulares */
+@media (max-width: 900px) {
+    .horizontal-card {
+        flex-direction: column;
+    }
+    .side-header {
+        width: 100%;
+        padding: 15px;
+    }
+    .content-grid {
+        grid-template-columns: 1fr; /* Una sola columna en móvil */
+        padding: 20px;
+    }
 }
